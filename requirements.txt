@@ -1,0 +1,8 @@
+pymongo
+python-dotenv
+requests
+chromadb
+sentence-transformers
+google-generativeai
+celery
+redis
